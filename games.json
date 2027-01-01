@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:40:00-06:00",
+  "updatedAt": "2027-01-01T15:50:00-06:00",
   "games": [
     {
       "id": "sf-racing",
@@ -82,6 +82,20 @@
       "sourcePost": "https://x.com/ektelligence/status/2138982084782051809",
       "addedAt": "2027-01-01T15:40:00-06:00",
       "popularity": 115,
+      "controller": null,
+      "xaiVerified": false
+    },
+    {
+      "id": "brick-nyc",
+      "title": "Brick NYC",
+      "url": "https://brandonbarker.me/brick-nyc/",
+      "maker": "grok5",
+      "image": "https://raw.githubusercontent.com/krennic212/grok-arcade-data/main/covers/brick-nyc.svg",
+      "description": "Explore New York City built from Lego-style bricks in your browser. Loads slowly — give it a moment.",
+      "creator": "Brandon Barker",
+      "sourcePost": "https://x.com/BrandonBark/status/2138844046181453841",
+      "addedAt": "2027-01-01T15:50:00-06:00",
+      "popularity": 116,
       "controller": null,
       "xaiVerified": false
     },
