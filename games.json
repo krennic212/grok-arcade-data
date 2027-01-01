@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:40:00-06:00",
+  "updatedAt": "2027-01-01T15:22:00-06:00",
   "games": [
     {
       "id": "sf-racing",
@@ -55,6 +55,20 @@
       "addedAt": "2027-01-01T13:25:24-06:00",
       "popularity": 228,
       "controller": null,
+      "xaiVerified": false
+    },
+    {
+      "id": "rave34",
+      "title": "Rave34",
+      "url": "https://rave34.com/",
+      "maker": "grok5",
+      "image": "https://raw.githubusercontent.com/krennic212/grok-arcade-data/main/covers/rave34.svg",
+      "description": "First-person winter-night BMW rally through snowy forest roads, endless or sprint.",
+      "creator": "@kobahub",
+      "sourcePost": "https://x.com/kobahub/status/2138981773254209810",
+      "addedAt": "2027-01-01T15:22:00-06:00",
+      "popularity": 1064,
+      "controller": true,
       "xaiVerified": false
     },
     {
