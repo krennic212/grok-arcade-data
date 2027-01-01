@@ -98,20 +98,6 @@
       "popularity": 9448,
       "controller": true,
       "xaiVerified": false
-    },
-    {
-      "id": "cave-shooter",
-      "title": "Gems Cave Shooter",
-      "url": "https://gems-cave-shooter.flourishingseal128.chatgpt.site/",
-      "maker": "astra",
-      "image": "https://raw.githubusercontent.com/krennic212/grok-arcade-data/main/covers/cave-shooter.svg",
-      "description": "Pick a fighter and battle through 18 underground rooms and three bosses.",
-      "creator": "@DonPudgy",
-      "sourcePost": "https://x.com/DonPudgy/status/2132360189563027528",
-      "addedAt": "2027-01-01T13:25:24-06:00",
-      "popularity": 71,
-      "controller": null,
-      "xaiVerified": false
     }
   ]
 }
