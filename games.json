@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:22:00-06:00",
+  "updatedAt": "2027-01-01T15:40:00-06:00",
   "games": [
     {
       "id": "sf-racing",
@@ -69,6 +69,20 @@
       "addedAt": "2027-01-01T15:22:00-06:00",
       "popularity": 1064,
       "controller": true,
+      "xaiVerified": false
+    },
+    {
+      "id": "thrust-la",
+      "title": "THRUST Los Angeles",
+      "url": "https://thrust-la.vercel.app/",
+      "maker": "grok5",
+      "image": "https://raw.githubusercontent.com/krennic212/grok-arcade-data/main/covers/thrust-la.svg",
+      "description": "Thrust through a neon Los Angeles cityscape in your browser.",
+      "creator": "unknown",
+      "sourcePost": "https://thrust-la.vercel.app/",
+      "addedAt": "2027-01-01T15:40:00-06:00",
+      "popularity": 0,
+      "controller": null,
       "xaiVerified": false
     },
     {
