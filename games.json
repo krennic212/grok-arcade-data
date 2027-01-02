@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:49:00-06:00",
+  "updatedAt": "2027-01-02T04:45:00-06:00",
   "games": [
     {
       "id": "sf-racing",
@@ -569,11 +569,11 @@
       "image": "https://sanctuary-fan-arpg.vercel.app/media/shot-world.webp",
       "description": "Dark fantasy action RPG: cross the frozen Fractured Peaks, descend into dungeons and face the Daughter of Hatred, solo or with up to three friends.",
       "creator": "@yunta_tsai",
-      "sourcePost": null,
+      "sourcePost": "https://x.com/elonmusk/status/2139248704855105693",
       "addedAt": "2027-01-01T22:49:00-06:00",
       "popularity": 4911,
       "controller": true,
-      "xaiVerified": false
+      "xaiVerified": true
     },
     {
       "id": "omenfire",
@@ -644,6 +644,20 @@
       "popularity": 140,
       "controller": null,
       "xaiVerified": false
+    },
+    {
+      "id": "emberline",
+      "title": "EMBERLINE",
+      "url": "https://computer.somethingbig.ai",
+      "maker": "grok5",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2139241304416555008/img/uvTDkLZwTrOkRO1A.jpg",
+      "description": "Cinematic military shooter running as real machine code on the simulated HALIDE HX-32 console; freeze any frame and zoom down to the electrons. Desktop keyboard and mouse.",
+      "creator": "@mattshumer_",
+      "sourcePost": "https://x.com/elonmusk/status/2139246154911248434",
+      "addedAt": "2027-01-02T04:45:00-06:00",
+      "popularity": null,
+      "controller": null,
+      "xaiVerified": true
     }
   ]
 }
