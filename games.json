@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:17:00-06:00",
+  "updatedAt": "2027-01-01T15:50:00-06:00",
   "games": [
     {
       "id": "sf-racing",
@@ -96,20 +96,6 @@
       "sourcePost": "https://x.com/BrandonBark/status/2138844046181453841",
       "addedAt": "2027-01-01T15:50:00-06:00",
       "popularity": 116,
-      "controller": null,
-      "xaiVerified": false
-    },
-    {
-      "id": "neon-drift-2055",
-      "title": "Neon Drift 2055",
-      "url": "https://neon-drift-2055.pages.dev/",
-      "maker": "grok5",
-      "image": "https://raw.githubusercontent.com/krennic212/grok-arcade-data/main/covers/neon-drift-2055.svg",
-      "description": "Neon-soaked futuristic drift racing in 2055. Loads slowly (~30 MB) — give it a moment.",
-      "creator": "@skirano",
-      "sourcePost": null,
-      "addedAt": "2027-01-01T21:17:00-06:00",
-      "popularity": 0,
       "controller": null,
       "xaiVerified": false
     },
