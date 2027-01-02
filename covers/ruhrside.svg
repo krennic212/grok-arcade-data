@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0618"/><stop offset=".55" stop-color="#1e1b4b"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".38" r=".55"><stop offset="0" stop-color="#818cf8" stop-opacity=".75"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="720" fill="url(#bg)"/><rect width="1280" height="720" fill="url(#glow)"/>
+<circle cx="364" cy="177" r="3" fill="#22d3ee" opacity=".8"/><circle cx="89" cy="299" r="4" fill="#22d3ee" opacity=".8"/><circle cx="497" cy="254" r="5" fill="#22d3ee" opacity=".8"/><circle cx="548" cy="93" r="6" fill="#22d3ee" opacity=".8"/><circle cx="407" cy="278" r="3" fill="#22d3ee" opacity=".8"/><circle cx="537" cy="174" r="4" fill="#22d3ee" opacity=".8"/><circle cx="995" cy="148" r="5" fill="#22d3ee" opacity=".8"/><circle cx="610" cy="67" r="6" fill="#22d3ee" opacity=".8"/><circle cx="562" cy="271" r="3" fill="#22d3ee" opacity=".8"/><circle cx="261" cy="322" r="4" fill="#22d3ee" opacity=".8"/><circle cx="76" cy="260" r="5" fill="#22d3ee" opacity=".8"/><circle cx="495" cy="245" r="6" fill="#22d3ee" opacity=".8"/><circle cx="843" cy="166" r="3" fill="#22d3ee" opacity=".8"/><circle cx="1034" cy="71" r="4" fill="#22d3ee" opacity=".8"/>
+<path d="M0 470 L180 330 L330 440 L520 290 L700 430 L900 300 L1080 430 L1280 340 L1280 720 L0 720 Z" fill="#020617" opacity=".55"/>
+<path d="M0 470 L180 330 L330 440 L520 290 L700 430 L900 300 L1080 430 L1280 340" stroke="#818cf8" stroke-width="5" fill="none"/>
+<circle cx="640" cy="250" r="120" fill="none" stroke="#22d3ee" stroke-width="6" opacity=".9"/>
+<circle cx="640" cy="250" r="78" fill="none" stroke="#818cf8" stroke-width="4" opacity=".8"/>
+<path d="M120 660 C420 580 860 580 1160 660" stroke="#818cf8" stroke-width="5" fill="none" opacity=".7"/>
+<text x="640" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="88" font-weight="900" fill="#ffffff" letter-spacing="3">RUHRSIDE</text>
+<text x="640" y="695" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#818cf8" letter-spacing="10">OPUS</text>
+</svg>

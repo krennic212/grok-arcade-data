@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030712"/><stop offset=".55" stop-color="#172554"/><stop offset="1" stop-color="#581c87"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".38" r=".55"><stop offset="0" stop-color="#22d3ee" stop-opacity=".75"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="720" fill="url(#bg)"/><rect width="1280" height="720" fill="url(#glow)"/>
+<circle cx="400" cy="235" r="3" fill="#e879f9" opacity=".8"/><circle cx="978" cy="88" r="4" fill="#e879f9" opacity=".8"/><circle cx="461" cy="202" r="5" fill="#e879f9" opacity=".8"/><circle cx="986" cy="305" r="6" fill="#e879f9" opacity=".8"/><circle cx="462" cy="256" r="3" fill="#e879f9" opacity=".8"/><circle cx="249" cy="244" r="4" fill="#e879f9" opacity=".8"/><circle cx="664" cy="316" r="5" fill="#e879f9" opacity=".8"/><circle cx="126" cy="259" r="6" fill="#e879f9" opacity=".8"/><circle cx="944" cy="169" r="3" fill="#e879f9" opacity=".8"/><circle cx="899" cy="147" r="4" fill="#e879f9" opacity=".8"/><circle cx="303" cy="216" r="5" fill="#e879f9" opacity=".8"/><circle cx="1114" cy="309" r="6" fill="#e879f9" opacity=".8"/><circle cx="1215" cy="257" r="3" fill="#e879f9" opacity=".8"/><circle cx="343" cy="169" r="4" fill="#e879f9" opacity=".8"/>
+<path d="M0 470 L180 330 L330 440 L520 290 L700 430 L900 300 L1080 430 L1280 340 L1280 720 L0 720 Z" fill="#020617" opacity=".55"/>
+<path d="M0 470 L180 330 L330 440 L520 290 L700 430 L900 300 L1080 430 L1280 340" stroke="#22d3ee" stroke-width="5" fill="none"/>
+<circle cx="640" cy="250" r="120" fill="none" stroke="#e879f9" stroke-width="6" opacity=".9"/>
+<circle cx="640" cy="250" r="78" fill="none" stroke="#22d3ee" stroke-width="4" opacity=".8"/>
+<path d="M120 660 C420 580 860 580 1160 660" stroke="#22d3ee" stroke-width="5" fill="none" opacity=".7"/>
+<text x="640" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="68" font-weight="900" fill="#ffffff" letter-spacing="3">ABSHERON 1:1</text>
+<text x="640" y="695" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#22d3ee" letter-spacing="10">OPUS</text>
+</svg>
