@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:50:00-06:00",
+  "updatedAt": "2027-01-01T21:26:00-06:00",
   "games": [
     {
       "id": "sf-racing",
@@ -139,6 +139,20 @@
       "addedAt": "2027-01-01T13:25:24-06:00",
       "popularity": 9448,
       "controller": true,
+      "xaiVerified": false
+    },
+    {
+      "id": "mindblown-world",
+      "title": "Mindblown World",
+      "url": "https://mindblown.ai/world",
+      "maker": "grok5",
+      "image": "https://raw.githubusercontent.com/krennic212/grok-arcade-data/main/covers/mindblown-world.svg",
+      "description": "Explore and walk around an AI-generated 3D world in your browser. Optional sign-in; no account needed to explore.",
+      "creator": "Mindblown",
+      "sourcePost": null,
+      "addedAt": "2027-01-01T21:26:00-06:00",
+      "popularity": 0,
+      "controller": null,
       "xaiVerified": false
     }
   ]
