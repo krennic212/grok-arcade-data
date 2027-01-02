@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:45:00-06:00",
+  "updatedAt": "2027-01-01T22:49:00-06:00",
   "games": [
     {
       "id": "sf-racing",
@@ -558,6 +558,90 @@
       "sourcePost": "https://x.com/LexnLin/status/2132279413462974506",
       "addedAt": "2027-01-01T22:21:42-06:00",
       "popularity": 1031,
+      "controller": null,
+      "xaiVerified": false
+    },
+    {
+      "id": "cinderwake",
+      "title": "Cinderwake",
+      "url": "https://sanctuary-fan-arpg.vercel.app/",
+      "maker": "grok5",
+      "image": "https://sanctuary-fan-arpg.vercel.app/media/shot-world.webp",
+      "description": "Dark fantasy action RPG: cross the frozen Fractured Peaks, descend into dungeons and face the Daughter of Hatred, solo or with up to three friends.",
+      "creator": null,
+      "sourcePost": null,
+      "addedAt": "2027-01-01T22:49:00-06:00",
+      "popularity": null,
+      "controller": true,
+      "xaiVerified": false
+    },
+    {
+      "id": "omenfire",
+      "title": "Omenfire",
+      "url": "https://omenfire.apps.grok.bot",
+      "maker": "grok5",
+      "image": "https://omenfire.apps.grok.bot/ui/shots/2.webp",
+      "description": "Wield volcanoes, meteors and a striding colossus against enemy camps across an island.",
+      "creator": null,
+      "sourcePost": null,
+      "addedAt": "2027-01-01T22:49:00-06:00",
+      "popularity": null,
+      "controller": null,
+      "xaiVerified": false
+    },
+    {
+      "id": "qingmian",
+      "title": "Qingmian",
+      "url": "https://qingmian.dev",
+      "maker": "opus",
+      "image": "https://browsergaming.com/_astro/qingmian.p9sYcpb7_Z20PNTN.webp",
+      "description": "Terracotta Army metroidvania: a clay crossbowman wakes in the First Emperor's tomb and fights through burning ruins.",
+      "creator": null,
+      "sourcePost": null,
+      "addedAt": "2027-01-01T22:49:00-06:00",
+      "popularity": null,
+      "controller": true,
+      "xaiVerified": false
+    },
+    {
+      "id": "overdeep",
+      "title": "OVERDEEP",
+      "url": "https://playoverdeep.pages.dev",
+      "maker": "opus",
+      "image": "https://browsergaming.com/_astro/overdeep.C_0Y0799_Z16pPfd.webp",
+      "description": "First-person shooter on a planet where water falls up and the ocean is the sky; repair the machine holding the sea overhead.",
+      "creator": null,
+      "sourcePost": null,
+      "addedAt": "2027-01-01T22:49:00-06:00",
+      "popularity": null,
+      "controller": null,
+      "xaiVerified": false
+    },
+    {
+      "id": "8849-a-descent",
+      "title": "8849: A Descent",
+      "url": "https://yidakra.github.io/8849/",
+      "maker": "opus",
+      "image": "https://browsergaming.com/_astro/8849-a-descent.D9yQiywF_2YG5q.webp",
+      "description": "Ski Mount Everest from the summit to Base Camp on real terrain data, one breath at a time.",
+      "creator": null,
+      "sourcePost": null,
+      "addedAt": "2027-01-01T22:49:00-06:00",
+      "popularity": null,
+      "controller": null,
+      "xaiVerified": false
+    },
+    {
+      "id": "wingsuit-simulator",
+      "title": "Wingsuit Simulator",
+      "url": "https://wingsuit-simulator.vercel.app",
+      "maker": "opus",
+      "image": "https://neongamewall.com/thumbs/jungfrau-wingsuit-1200.webp",
+      "description": "Wingsuit flight down the real Swiss Alps from the Jungfrau, Silberhorn and M\u00fcrren wall; open the parachute in time.",
+      "creator": null,
+      "sourcePost": null,
+      "addedAt": "2027-01-01T22:49:00-06:00",
+      "popularity": null,
       "controller": null,
       "xaiVerified": false
     }
