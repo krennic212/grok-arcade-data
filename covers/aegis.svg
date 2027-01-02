@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0618"/><stop offset=".55" stop-color="#1e1b4b"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".38" r=".55"><stop offset="0" stop-color="#818cf8" stop-opacity=".75"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="720" fill="url(#bg)"/><rect width="1280" height="720" fill="url(#glow)"/>
+<circle cx="1120" cy="285" r="3" fill="#22d3ee" opacity=".8"/><circle cx="1216" cy="326" r="4" fill="#22d3ee" opacity=".8"/><circle cx="933" cy="186" r="5" fill="#22d3ee" opacity=".8"/><circle cx="1192" cy="151" r="6" fill="#22d3ee" opacity=".8"/><circle cx="487" cy="142" r="3" fill="#22d3ee" opacity=".8"/><circle cx="399" cy="215" r="4" fill="#22d3ee" opacity=".8"/><circle cx="241" cy="158" r="5" fill="#22d3ee" opacity=".8"/><circle cx="811" cy="69" r="6" fill="#22d3ee" opacity=".8"/><circle cx="1030" cy="122" r="3" fill="#22d3ee" opacity=".8"/><circle cx="762" cy="285" r="4" fill="#22d3ee" opacity=".8"/><circle cx="139" cy="101" r="5" fill="#22d3ee" opacity=".8"/><circle cx="356" cy="280" r="6" fill="#22d3ee" opacity=".8"/><circle cx="88" cy="250" r="3" fill="#22d3ee" opacity=".8"/><circle cx="1087" cy="92" r="4" fill="#22d3ee" opacity=".8"/>
+<path d="M0 470 L180 330 L330 440 L520 290 L700 430 L900 300 L1080 430 L1280 340 L1280 720 L0 720 Z" fill="#020617" opacity=".55"/>
+<path d="M0 470 L180 330 L330 440 L520 290 L700 430 L900 300 L1080 430 L1280 340" stroke="#818cf8" stroke-width="5" fill="none"/>
+<circle cx="640" cy="250" r="120" fill="none" stroke="#22d3ee" stroke-width="6" opacity=".9"/>
+<circle cx="640" cy="250" r="78" fill="none" stroke="#818cf8" stroke-width="4" opacity=".8"/>
+<path d="M120 660 C420 580 860 580 1160 660" stroke="#818cf8" stroke-width="5" fill="none" opacity=".7"/>
+<text x="640" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="88" font-weight="900" fill="#ffffff" letter-spacing="3">AEGIS</text>
+<text x="640" y="695" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#818cf8" letter-spacing="10">ASTRA</text>
+</svg>
